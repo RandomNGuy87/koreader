@@ -325,4 +325,4 @@ To disable ccache, use `export USE_NO_CCACHE=1` before make.
 [circleci-conf]:https://github.com/koreader/koreader/blob/master/.circleci/config.yml
 [koreader-weblate]:https://hosted.weblate.org/engage/koreader/
 [base-readme]:https://github.com/koreader/koreader-base/blob/master/README.md
-[l10n-readme]:https://github.com/koreader/koreader/blob/master/l10n/README.md
+[l10n-readme]:https://github.com/koreader/koreader-translations/blob/master/README.md
